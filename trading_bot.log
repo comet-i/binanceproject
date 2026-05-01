@@ -1,0 +1,8 @@
+2026-05-01 23:10:01,427 - TradingBot - INFO - Placing Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-01 23:10:01,933 - TradingBot - ERROR - API Error: API-key format invalid.
+2026-05-01 23:10:08,826 - TradingBot - INFO - Placing Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-01 23:10:09,034 - TradingBot - ERROR - API Error: API-key format invalid.
+2026-05-01 23:20:50,991 - TradingBot - INFO - Placing Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-01 23:20:51,257 - TradingBot - ERROR - API Error: API-key format invalid.
+2026-05-01 23:35:57,331 - TradingBot - INFO - Placing Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-01 23:35:57,819 - TradingBot - ERROR - API Error: API-key format invalid.
